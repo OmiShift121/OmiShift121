@@ -1,4 +1,4 @@
-### hey - i'm Omi
+### Hey - I'm Omi
 
 underpaid developer. occasional researcher. full-time debugger.
 
